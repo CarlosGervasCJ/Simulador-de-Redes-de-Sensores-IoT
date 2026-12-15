@@ -1,3 +1,4 @@
 # Simulador de redes de sensores IoT
 
-Criado em windows Forms, para fins educacionais
+Criado com windows Forms, para fins de avaliação acadêmica.
+
