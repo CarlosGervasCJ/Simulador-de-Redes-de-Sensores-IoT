@@ -8,11 +8,11 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace Simulador_de_Redes_de_Sensores_IoT
+namespace Simulador_de_Redes_de_Sensores_IoT.Forms
 {
-    public partial class Form1 : Form
+    public partial class FrmEstatisticas : Form
     {
-        public Form1()
+        public FrmEstatisticas()
         {
             InitializeComponent();
         }

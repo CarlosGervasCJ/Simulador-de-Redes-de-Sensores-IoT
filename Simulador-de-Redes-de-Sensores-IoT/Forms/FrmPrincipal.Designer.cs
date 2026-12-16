@@ -1,6 +1,6 @@
 ﻿namespace Simulador_de_Redes_de_Sensores_IoT
 {
-    partial class Form1
+    partial class FrmPrincipal
     {
         /// <summary>
         /// Variável de designer necessária.
@@ -34,7 +34,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1396, 715);
+            this.ClientSize = new System.Drawing.Size(742, 479);
             this.Name = "Form1";
             this.Text = "Form1";
             this.ResumeLayout(false);

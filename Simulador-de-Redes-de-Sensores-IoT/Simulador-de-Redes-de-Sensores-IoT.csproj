@@ -46,16 +46,56 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Form1.cs">
+    <Compile Include="Enums\EstadoSensor.cs" />
+    <Compile Include="Enums\EstadoSimulacao.cs" />
+    <Compile Include="Enums\TipoSensor.cs" />
+    <Compile Include="Forms\FrmEstatisticas.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Form1.Designer.cs">
-      <DependentUpon>Form1.cs</DependentUpon>
+    <Compile Include="Forms\FrmEstatisticas.Designer.cs">
+      <DependentUpon>FrmEstatisticas.cs</DependentUpon>
     </Compile>
+    <Compile Include="Forms\FrmHistorico.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FrmHistorico.Designer.cs">
+      <DependentUpon>FrmHistorico.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FrmSimulacao.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FrmSimulacao.Designer.cs">
+      <DependentUpon>FrmSimulacao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FrmSensores.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FrmSensores.Designer.cs">
+      <DependentUpon>FrmSensores.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FrmPrincipal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FrmPrincipal.Designer.cs">
+      <DependentUpon>FrmPrincipal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Interfaces\IComunicavel.cs" />
+    <Compile Include="Interfaces\IReceptor.cs" />
+    <Compile Include="Models\EstatisticaSensor.cs" />
+    <Compile Include="Models\Leitura.cs" />
+    <Compile Include="Models\RedeSensores.cs" />
+    <Compile Include="Models\SensorHumidade.cs" />
+    <Compile Include="Models\SensorPresenca.cs" />
+    <Compile Include="Models\SensorTemperatura.cs" />
+    <Compile Include="Models\Sensor.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <EmbeddedResource Include="Form1.resx">
-      <DependentUpon>Form1.cs</DependentUpon>
+    <Compile Include="Services\GeradorLeituras.cs" />
+    <Compile Include="Services\GestorSensores.cs" />
+    <Compile Include="Services\ServicoEstatisticas.cs" />
+    <Compile Include="Services\ServicoHistorico.cs" />
+    <EmbeddedResource Include="Forms\FrmPrincipal.resx">
+      <DependentUpon>FrmPrincipal.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
@@ -79,5 +119,6 @@
   <ItemGroup>
     <None Include="App.config" />
   </ItemGroup>
+  <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

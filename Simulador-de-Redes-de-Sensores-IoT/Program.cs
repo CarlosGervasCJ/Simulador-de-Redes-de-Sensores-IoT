@@ -16,7 +16,7 @@ namespace Simulador_de_Redes_de_Sensores_IoT
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new Form1());
+            Application.Run(new FrmPrincipal());
         }
     }
 }
